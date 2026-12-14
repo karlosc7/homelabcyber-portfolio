@@ -7,7 +7,7 @@
 - **Clasificación:** Público / Revisar antes de publicar
 
 ## 1. Resumen
-Describe el objetivo y el resultado confirmado. Si no se ha ejecutado, indica “Pendiente”.
+Describe objetivo y resultado confirmado. Si no se ha ejecutado, indica “Pendiente”.
 
 ## 2. Objetivo
 ¿Qué pregunta técnica responde la práctica?
@@ -19,7 +19,7 @@ Describe el objetivo y el resultado confirmado. Si no se ha ejecutado, indica �
 - Límites y condiciones de parada:
 
 ## 4. Arquitectura
-Diagrama, máquinas, interfaces, subredes de laboratorio y servicios. No incluyas datos de redes reales.
+Diagrama, máquinas, interfaces y subredes de laboratorio. No incluyas datos de redes reales.
 
 ## 5. Herramientas y versiones
 | Herramienta | Versión | Uso |

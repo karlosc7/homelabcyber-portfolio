@@ -1,17 +1,17 @@
 # Crosscreek
 
-**Estado: pendiente de revisión y despliegue.**
+- **Repositorio:** https://github.com/wren-creator/crosscreek
+- **Estado:** referencia aportada; pendiente de revisión.
 
-Repositorio: https://github.com/wren-creator/crosscreek
+El archivo proporcionado solo contenía el enlace al repositorio. Antes de decidir su uso, revisar directamente su descripción, documentación, licencia, arquitectura, requisitos y estado de mantenimiento.
 
-Antes de definir pruebas, revisa README, licencia, arquitectura, requisitos y método de despliegue.
-
-Registra:
+Registrar:
+- Propósito verificado:
 - Versión o commit:
 - Requisitos:
 - Método de despliegue:
 - Componentes:
 - Alcance autorizado:
-- Prácticas previstas:
+- Posible encaje en HomeLabCyber:
 
-Resultados: pendientes de inspección y ejecución. Usa `../../templates/informe-laboratorio.md`.
+No se presupone que sea un simulador OT/ICS ni se le asigna una función hasta revisar su contenido. Para documentar una práctica, utilizar `../../templates/informe-laboratorio.md`.

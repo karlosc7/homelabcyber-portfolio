@@ -1,18 +1,17 @@
 # GRFICSv3
 
-**Estado: pendiente de revisión y despliegue.**
+- **Repositorio:** https://github.com/Fortiphyd/GRFICSv3
+- **Estado:** referencia aportada; pendiente de revisión y despliegue.
 
-Repositorio: https://github.com/Fortiphyd/GRFICSv3
+Antes de planificar pruebas, revisar el README, la licencia, arquitectura, requisitos, método de instalación y límites de seguridad del proyecto.
 
-Antes de definir pruebas, revisa README, licencia, arquitectura, requisitos y método de despliegue.
-
-Registra:
+Registrar:
 - Versión o commit:
 - Requisitos:
-- Método de despliegue:
 - Componentes identificados:
-- Red aislada:
+- Método de despliegue:
+- Segmentos de red:
 - Alcance autorizado:
 - Prácticas previstas:
 
-Resultados: pendientes de inspección y ejecución. Usa `../../templates/informe-laboratorio.md`.
+No se atribuyen aquí funcionalidades ni resultados que no se hayan verificado. Para cada ejercicio, utilizar `../../templates/informe-laboratorio.md`.
